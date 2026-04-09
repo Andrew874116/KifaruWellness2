@@ -1,0 +1,185 @@
+<resources>
+    <string name="app_name">KifaruWellness</string>
+
+    <string name="healthy_recipes">
+Healthy Recipes  \n
+
+1. Fruit Salad \n
+A mix of fresh fruits like bananas, apples, and oranges. A mix of fresh fruits like bananas, apples, and oranges. A mix of fresh fruits like bananas, apples, and oranges. A mix of fresh fruits like bananas, apples, and oranges. \n\n\n
+
+2. Grilled Chicken \n
+Low-fat grilled chicken served with vegetables. \n\n\n
+
+3. Vegetable Stir Fry  \n
+Carrots, broccoli, and peppers cooked lightly.  \n\n\n
+
+4. Oatmeal Breakfast  \n
+Oats with milk and fruits.  \n\n\n
+
+5. Avocado Toast \n
+Whole grain bread topped with avocado.  \n\n\n
+
+6. Boiled Eggs  \n
+Rich in protein and easy to prepare. \n\n\n
+
+7. Smoothie Bowl \n
+Blended fruits with yogurt and nuts.  \n\n\n
+
+8. Brown Rice and Beans  \n
+Healthy and full of fiber.  \n\n\n
+
+9. Baked Fish  \n
+Fish baked with lemon and spices.  \n\n\n
+
+10. Greek Yogurt with Honey  \n
+Good for digestion and very nutritious. \n\n\n
+</string>
+
+
+    <string name="nutrition">
+Nutrition Advice \n\n
+
+1. Fruit Salad \n
+A mix of fresh fruits like bananas, apples, and oranges. Great for vitamins, minerals, and fiber.\n\n\n
+
+2. Grilled Chicken \n
+Low-fat grilled chicken served with vegetables. Excellent source of lean protein.\n\n\n
+
+3. Vegetable Stir Fry \n
+Carrots, broccoli, and peppers cooked lightly. Packed with antioxidants and fiber.\n\n\n
+
+4. Oatmeal Breakfast \n
+Oats with milk and fruits. Supports heart health and keeps you full.\n\n\n
+
+5. Avocado Toast \n
+Whole grain bread topped with avocado. Rich in healthy fats and fiber.\n\n\n
+
+6. Boiled Eggs \n
+Rich in protein and easy to prepare. Helps muscle growth and brain function.\n\n\n
+
+7. Smoothie Bowl \n
+Blended fruits with yogurt and nuts. Provides protein, vitamins, and probiotics.\n\n\n
+
+8. Brown Rice and Beans \n
+Healthy and full of fiber. Great combination of complex carbs and protein.\n\n\n
+
+9. Baked Fish \n
+Fish baked with lemon and  spices. Excellent omega-3 fatty acids source.\n\n\n
+
+10. Greek Yogurt with Honey \n
+Good for digestion and very nutritious. Rich in protein and probiotics.\n\n\n
+
+11. Almonds \n
+A handful of almonds daily. Supports heart health and keeps you energized.\n\n\n
+
+12. Spinach Salad \n
+Spinach, cherry tomatoes, cucumbers, and olive oil. High in iron and vitamins.\n\n\n
+
+13. Quinoa Bowl \n
+Quinoa with vegetables and chickpeas. Complete protein with fiber.\n\n\n
+
+14. Cottage Cheese \n
+Low-fat cottage cheese with fruits. High protein and calcium.\n\n\n
+
+15. Lentil Soup \n
+Warm lentil soup with spices. Excellent source of plant protein and fiber.\n\n\n
+
+16. Berries Mix \n
+Blueberries, raspberries, and strawberries. Rich in antioxidants and vitamins.\n\n\n
+
+17. Sweet Potato \n
+Baked sweet potato. High in fiber and vitamin A.\n\n\n
+
+18. Chia Pudding \n
+Chia seeds soaked in milk or yogurt. Rich in omega-3s and fiber.\n\n\n
+
+19. Turkey Wrap \n
+Whole wheat wrap with turkey and veggies. Lean protein and complex carbs.\n\n\n
+
+20. Green Tea\n
+Unsweetened green tea. Boosts metabolism and rich in antioxidants.\n\n\n
+</string>
+
+    <string name="meditation">
+        Its time to meditate \n\n\n
+        1. When you meditate, you relax your mind. \n
+        You can meditate by exercising everyday. \n\n\n
+        2. Meditation involves using a lot of energy from \n
+        your brain, hence you need to eat a lot. \n\n\n
+        3.When meditating, you have to learn how to \n
+        focus, hence avoid all distractions that may come \n
+        your way at all costs.\n\n\n
+        4.Meditation is also a form of healing which \n
+        was discovered by the ancient doctors, hence is \n
+        highly medicinal. \n\n\n
+        5.You can also attend sound therapy sessions which \n
+        help with meditation if you find it difficult. \n\n\n
+        6.We therefore, highly recommend meditation as a \n
+        form of self healing, do not rely on doctors at all times.
+
+
+
+    </string>
+
+    <string name="hydration">
+        Let us hydrate !\n\n
+        1. You need too drink enough water, it is good for your \n
+        health. \n\n\n\n
+        2. Hydration does not mean drinking water only, it also \n
+        includes intake of all healthy liquids.\n\n\n\n
+        3. The liquids can come from watery fruits or smoothies or
+        even respetive organic fruit juices. \n\n\n\n
+        4. In conclusion, ensure you drink at least 8 glasses of water \n
+        a day, regardless of the source of the fluid.
+
+    </string>
+
+    <string name="exercise">
+        Let us exercise!\n\n
+        1. Exercise is good for our health, but regular\n
+        Exercise is better.\n\n\n\n
+        2. Exercise has a wide range of how you can do it,\n
+        not only in the gym but also at the convenience of your home.\n\n\n\n
+        3. Exercise, regular exercise to be precise, requires a \n
+        lot of discipline.\n\n\n\n
+        4 .Exercise helps burn calories and hence improves your\n
+        blood flow, hence very healthy.\n\n\n\n
+    </string>
+
+    <string name="motivation">
+        Let us motivate ourselves!\n\n
+        1. When it comes to motivation, one can either\n
+        motivate themselves or get motivate by someone else.\n\n\n\n
+        2. Motivation keeps you going and very enegertic as you tackle important
+        tasks in maintaining a good health, which seem hard, like regular exercise\n\n\n\n
+        3. It is good to keep yourself motivated at all times to\n
+        achieve what you think is hard or impossible.\n\n\n\n
+        4. Motivation wil help you achieve you weekly goals,\n
+        hence we highly recommmend it.\n\n\n\n
+    </string>
+
+    <string name="goals">
+        Let us  learn to set and achieve our goals!\n\n
+        1. To ensue we live a healthy life, we  should\n
+        set goals that wil make us do.\n\n\n\n
+        2. Setting goals means that a consequence will come by  if \n
+        the goal is not achieved, in order to stay in control of yourself.\n\n\n\n
+        3. The consequence can also be a more difficult\n
+        goal to achieve hence you try as you can to achieve the first simpler one.\n\n\n\n
+        4. Goals help us with discipline and self control,\n
+        so that we keep on with the consistency for best results.\n\n\n\n
+    </string>
+
+    <string name="progress">
+        Let us check our progress !\n\n
+        1. Checking our progress may either motivate or discourage you,\n
+        depending on the result you expected versus whst you get.\n\n\n\n
+        2. Our progress should be checked regularly, in regular intervals,\n
+        for the sake of consistency.\n\n\n\n
+        3. Checking your progress helps you check on your \n
+        health, andhelps you keep you eye on the prize!\n\n\n\n
+        4. Progress! progress! Progress!;\n
+        progress is key, and is what keeps us going\n\n\n\n
+    </string>
+
+</resources>
